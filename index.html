@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Page Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>🌦️ Weather App</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- City Search Form -->
+        <form id="search">
+            <input
+                type="text"
+                name="city"
+                id="city-name"
+                placeholder="Enter city name..."
+            >
+
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Current Weather Information -->
+        <section id="weather-info">
+
+            <div id="city">📍City</div>
+            <div id="temperature">🌡️ Temperature</div>
+            <div id="weather">🌤️ Weather</div>
+            <div id="humidity">💧 Humidity</div>
+            <div id="wind-speed">💨 Wind Speed</div>
+
+        </section>
+
+        <!-- 5-Day Weather Forecast -->
+        <section id="forecast">
+
+            <h2>5-Day Forecast</h2>
+
+            <!-- Forecast Cards Container -->
+            <div id="forecast-container">
+
+                <div class="day-card">Day 1</div>
+                <div class="day-card">Day 2</div>
+                <div class="day-card">Day 3</div>
+                <div class="day-card">Day 4</div>
+                <div class="day-card">Day 5</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>

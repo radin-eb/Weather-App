@@ -1,0 +1,145 @@
+
+/* Global Settings */
+* {
+    box-sizing: border-box;
+}
+
+/* Main Page Style */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        -45deg,
+        #0B1220,
+        #0c2d48,
+        #075985,
+        #0B1220
+    );
+    background-size: 400% 400%;
+    animation: blueBackground 12s ease infinite;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+/* Background Animation */
+@keyframes blueBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Header Style */
+header {
+    padding: 20px;
+    text-align: center;
+    color: #38BDF8;
+    font-size: 32px;
+}
+
+/* Search Form */
+form {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+/* Input Field */
+input {
+    width: 250px;
+    height: 40px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Button Style */
+button {
+    background-color: #68B8DA;
+    color: #0B1220;
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: #96DFFF;
+    transform: scale(1.05);
+}
+
+/* Current Weather Information */
+#weather-info {
+    background: #1E293B;
+    width: 350px;
+    max-width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Weather Information Text */
+#weather-info div {
+    margin: 15px 0;
+    font-size: 30px;
+}
+
+/* Weather Forecast Section */
+#forecast {
+    background: #1E293B;
+    width: 350px;
+    max-width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Forecast Container */
+#forecast-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Daily Forecast Cards */
+.day-card {
+    background: #334155;
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 70px;
+    white-space: pre-line;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        font-size: 24px;
+    }
+
+    input {
+        width: 60%;
+    }
+
+    #weather-info div {
+        font-size: 22px;
+    }
+
+    #forecast {
+        width: 80%;
+    }
+}
